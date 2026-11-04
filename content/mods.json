@@ -1,0 +1,413 @@
+[
+  {
+    "slug": "desert-of-the-real",
+    "name": "Desert of the Real",
+    "short": "Desert of the Real",
+    "phase": 1,
+    "phase_name": "The World",
+    "mod_id": "desert_of_the_real",
+    "version": "0.5.0",
+    "status": "development",
+    "modrinth": "",
+    "github": "",
+    "logo": "",
+    "cover_texture": "dotr/scorched_earth_block.png",
+    "summary": "A new dimension called The Real: a scorched wasteland under a permanent thunderstorm, with human pod fields, machine cities and a planet-wide tunnel network underneath.",
+    "goal": "Create the world where all the other Matrix mods take place.",
+    "about": [
+      "The Real is 1,344 blocks tall, from Y -320 up to Y 1024, and the sky never clears: a thunderstorm runs forever. Oceans are filled in with scorched earth, so the whole planet is walkable ground.",
+      "Four surface biomes share the map in large, irregular regions: Wastelands (about 45%), Ash Wastes (25%), Pod Farms (15%) and Machine City (15%). Under them run machine tunnels big enough for a hovercraft, with access shafts down from the surface."
+    ],
+    "requires": [
+      {
+        "name": "NeoForge",
+        "version": "21.1 or newer"
+      },
+      {
+        "name": "Minecraft",
+        "version": "1.21.1"
+      }
+    ],
+    "features": [
+      {
+        "name": "Human Pod Fields",
+        "status": "done",
+        "note": "The Pod Farms biome, with rows of pod cages and clusters of pod towers ringed in red machine light."
+      },
+      {
+        "name": "Machine Cities",
+        "status": "done",
+        "note": "The Machine City biome: dome processors, tower clusters and megastructures plated in circuit boards."
+      },
+      {
+        "name": "Underground Tunnel Networks",
+        "status": "done",
+        "note": "Machine tunnels in three sizes, up to 60 blocks wide, with hovercraft access shafts down from the surface."
+      },
+      {
+        "name": "Wasteland Surface",
+        "status": "done",
+        "note": "Wastelands and Ash Wastes, with craters, roofless ruined buildings and filled-in oceans."
+      },
+      {
+        "name": "Machine Infrastructure",
+        "status": "done",
+        "note": "A planet-wide grid of machine cable bundles and transmission pylons 30 to 70 blocks tall."
+      },
+      {
+        "name": "Underground Biomes",
+        "status": "partial",
+        "note": "Six underground zones are built (old-Earth remnant pockets, machine roots, the pod underbelly, the void deep), but they don't generate in the world yet."
+      },
+      {
+        "name": "Machine Resources",
+        "status": "partial",
+        "note": "Three ores exist as blocks, but they don't generate in the world yet and mining them drops nothing."
+      }
+    ],
+    "issues": [
+      {
+        "kind": "limitation",
+        "title": "Mined blocks drop nothing",
+        "detail": "The blocks have no loot tables yet, so breaking any Desert of the Real block gives no item.",
+        "status": "planned"
+      },
+      {
+        "kind": "limitation",
+        "title": "No portal yet",
+        "detail": "Enter The Real with a command. See the Commands page in the wiki.",
+        "status": "planned"
+      },
+      {
+        "kind": "limitation",
+        "title": "Ores and underground zones don't generate yet",
+        "detail": "Electromagnetic ore, conductive crystal and scorched iron ore exist as blocks, and the underground zones are built, but no biome places them yet.",
+        "status": "planned"
+      }
+    ],
+    "changelog": [
+      {
+        "date": "2026-06-03",
+        "version": "0.5.0",
+        "notes": [
+          "New tunnel feature."
+        ]
+      },
+      {
+        "date": "2026-06-02",
+        "version": "",
+        "notes": [
+          "Machine tunnels.",
+          "New world generation pass.",
+          "Human pod fields."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "01-generators",
+    "name": "01 Generators",
+    "short": "01 Generators",
+    "phase": 2,
+    "phase_name": "The Technology",
+    "mod_id": "",
+    "version": "",
+    "status": "planned",
+    "modrinth": "",
+    "github": "",
+    "logo": "",
+    "cover_texture": "dotr/machine_circuit_board_0.png",
+    "summary": "The technology layer behind the machine cities: power generation, energy transmission, circuit networks and EMP.",
+    "goal": "Provide the technology layer powering Machine Cities.",
+    "about": [
+      "01 Generators hasn't started yet. This page lists what the roadmap plans for it, and fills in as work begins."
+    ],
+    "requires": [],
+    "features": [
+      {
+        "name": "Machine Power Generation",
+        "status": "planned",
+        "note": ""
+      },
+      {
+        "name": "Energy Transmission",
+        "status": "planned",
+        "note": ""
+      },
+      {
+        "name": "Machine Circuit Networks",
+        "status": "planned",
+        "note": ""
+      },
+      {
+        "name": "Machine Cables",
+        "status": "planned",
+        "note": "Decorative machine cables already exist in Desert of the Real."
+      },
+      {
+        "name": "EMP Systems",
+        "status": "planned",
+        "note": ""
+      },
+      {
+        "name": "Zion Technology",
+        "status": "planned",
+        "note": ""
+      },
+      {
+        "name": "Industrial Automation",
+        "status": "planned",
+        "note": ""
+      }
+    ],
+    "issues": [],
+    "changelog": []
+  },
+  {
+    "slug": "sentinels",
+    "name": "Matrix Sentinels",
+    "short": "Sentinels",
+    "phase": 3,
+    "phase_name": "The Threat",
+    "mod_id": "matrixsentinels",
+    "version": "0.4.0",
+    "status": "development",
+    "modrinth": "",
+    "github": "",
+    "logo": "",
+    "cover_texture": "dotr/red_machine_lantern.png",
+    "summary": "The machines that guard the Real: Sentinels that crawl on tentacle legs, take off to hunt, and strike from above.",
+    "goal": "Make the world feel inhabited and dangerous.",
+    "about": [
+      "A Sentinel is an armoured machine head with a cluster of red eyes and ten segmented tentacles. Near the ground all ten are legs: each one finds solid footing and steps on its own, half of them at a time, over slopes, steps and drops. High in the air, every tentacle swims like a squid.",
+      "A lone Sentinel runs at you as fast as you can sprint, and flies faster when you take to the air. Three or more together become a swarm that roams the sky as a loose, churning flock, then surrounds its prey and takes turns diving in to strike."
+    ],
+    "requires": [
+      {
+        "name": "NeoForge",
+        "version": "21.1 or newer"
+      },
+      {
+        "name": "Minecraft",
+        "version": "1.21.1"
+      },
+      {
+        "name": "GeckoLib",
+        "version": "4.7"
+      }
+    ],
+    "features": [
+      {
+        "name": "Sentinel Swarms",
+        "status": "partial",
+        "note": "Three or more Sentinels form a swarm: they roam together in the air, keep their distance, surround their prey and dive in two at a time."
+      },
+      {
+        "name": "Patrol Systems",
+        "status": "planned",
+        "note": ""
+      },
+      {
+        "name": "Hive Structures",
+        "status": "planned",
+        "note": ""
+      },
+      {
+        "name": "Machine Drones",
+        "status": "planned",
+        "note": ""
+      },
+      {
+        "name": "Tunnel Guardians",
+        "status": "planned",
+        "note": ""
+      },
+      {
+        "name": "Machine AI",
+        "status": "partial",
+        "note": "Sentinels walk or fly depending on their height, run at sprint speed on foot, fly up to Elytra speed, and strike with their tentacles."
+      }
+    ],
+    "issues": [
+      {
+        "kind": "limitation",
+        "title": "Legs only stand on floors",
+        "detail": "The legs find the ground below them. Walking on walls and ceilings is planned.",
+        "status": "planned"
+      },
+      {
+        "kind": "limitation",
+        "title": "Placeholder sounds and no drops",
+        "detail": "Sentinels use vanilla sounds for now and drop nothing when destroyed.",
+        "status": "planned"
+      }
+    ],
+    "changelog": [
+      {
+        "date": "2026-11-04",
+        "version": "0.4.0",
+        "notes": [
+          "All ten tentacles now walk, and the body follows the terrain so every foot reaches the ground.",
+          "Slower and fairer: sprint speed on foot, up to Elytra speed (72 km/h) in the air.",
+          "Rebuilt swarms: they roam the area together, keep their distance, surround their prey and dive in two at a time."
+        ]
+      },
+      {
+        "date": "2026-11-04",
+        "version": "0.3.0",
+        "notes": [
+          "Walking or flying now depends on height above the ground, not on whether the Sentinel is hunting.",
+          "Legs search harder for footing (steps, drops, slopes), so they stay on the ground.",
+          "Much faster: chases at 8.4 blocks/s and speeds up to keep pace with fast targets, up to 144 km/h.",
+          "Swarms: three or more Sentinels flock together, share targets and circle their prey."
+        ]
+      },
+      {
+        "date": "2026-11-03",
+        "version": "0.2.0",
+        "notes": [
+          "Rebuilt the Sentinel from scratch: new 3D model with glowing eyes and ten clawed tentacles.",
+          "Six legs plant on real blocks and step in a tripod gait; the arms strike over the body.",
+          "Hovering flight that syncs to every player, natural spawns in Desert of the Real, and a spawn egg."
+        ]
+      },
+      {
+        "date": "2026-05-23",
+        "version": "",
+        "notes": [
+          "Project started: Sentinel prototype with procedural legs and flight."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "legs-and-coils",
+    "name": "Create Aeronautics: Legs & Coils",
+    "short": "Legs & Coils",
+    "phase": 4,
+    "phase_name": "The Resistance",
+    "mod_id": "aeronautics_ik",
+    "version": "1.7.5",
+    "status": "released",
+    "modrinth": "",
+    "github": "",
+    "logo": "lnc/legs-and-coils-logo.webp",
+    "cover_texture": "lnc/superconductor.png",
+    "summary": "Electromagnetic levitation, gyroscopes and procedurally walking legs for Create Aeronautics machines.",
+    "goal": "Give players technology capable of surviving in the Machine World.",
+    "about": [
+      "Legs & Coils adds parts for the physics machines you build with Create Aeronautics. Superconductors float your machine, Electro Lift Coils push it in any direction, the Advanced Gyroscope keeps it level, and the Brain Controller turns swivel bearings into legs that step on their own.",
+      "Every leg solves its own inverse kinematics in the machine's frame, so it keeps walking when the body tilts. A Gait Controller times up to four legs so the machine always keeps feet on the ground."
+    ],
+    "requires": [
+      {
+        "name": "NeoForge",
+        "version": "21.1 or newer"
+      },
+      {
+        "name": "Minecraft",
+        "version": "1.21.1"
+      },
+      {
+        "name": "Sable",
+        "version": "1.2.2 or newer"
+      },
+      {
+        "name": "Create Aeronautics",
+        "version": "for swivel bearings (walking legs)"
+      }
+    ],
+    "features": [
+      {
+        "name": "Electromagnetic Levitation",
+        "status": "done",
+        "note": "Superconductor blocks lift ten times as hard as Levitite."
+      },
+      {
+        "name": "Advanced Gyroscopes",
+        "status": "done",
+        "note": "Keeps a machine level, or locks it to the angle it had when switched on."
+      },
+      {
+        "name": "Procedural Walking Machines",
+        "status": "done",
+        "note": "Brain Controllers step each leg; a Gait Controller times up to four."
+      },
+      {
+        "name": "Inverse Kinematics",
+        "status": "done",
+        "note": "Two-bone IK solved in the machine's own frame, so legs work while it tilts."
+      },
+      {
+        "name": "Coil Weapons",
+        "status": "planned",
+        "note": ""
+      },
+      {
+        "name": "Machine Propulsion",
+        "status": "done",
+        "note": "Electro Lift Coils thrust in any of six directions; the Heavy Electro Lift pushes eight times harder."
+      }
+    ],
+    "issues": [
+      {
+        "kind": "crash",
+        "title": "Crash when a Brain Controller moves a Swivel Bearing",
+        "detail": "Activating a linked swivel bearing crashed the game with ClassNotFoundException: RotaryConstraintHandle on Sable 2.x, which moved that class. Fixed in 1.7.6: legs work on Sable 1.2.2 and 2.x.",
+        "status": "fix-ready"
+      },
+      {
+        "kind": "crash",
+        "title": "Crash on dedicated servers",
+        "detail": "The server crashed while loading because network code touched client-only classes. Fixed in 1.7.6.",
+        "status": "fix-ready"
+      },
+      {
+        "kind": "limitation",
+        "title": "No survival recipes yet",
+        "detail": "All blocks come from the creative menu for now.",
+        "status": "planned"
+      }
+    ],
+    "changelog": [
+      {
+        "date": "",
+        "version": "1.7.6",
+        "notes": [
+          "Fixed the crash when a Brain Controller drives a Swivel Bearing on Sable 2.x (Create Aeronautics 1.3+).",
+          "Fixed the crash on dedicated servers.",
+          "Requires Sable 1.2.2 up to (not including) 3.0."
+        ]
+      },
+      {
+        "date": "2026-05-31",
+        "version": "1.7.5",
+        "notes": [
+          "Advanced Gyroscope with a 3D model.",
+          "Shader updates for the electromagnetic glow."
+        ]
+      },
+      {
+        "date": "2026-05-30",
+        "version": "",
+        "notes": [
+          "New shader for Superconductors."
+        ]
+      },
+      {
+        "date": "2026-05-29",
+        "version": "",
+        "notes": [
+          "First custom 3D block models."
+        ]
+      },
+      {
+        "date": "2026-05-23",
+        "version": "",
+        "notes": [
+          "Project started."
+        ]
+      }
+    ]
+  }
+]

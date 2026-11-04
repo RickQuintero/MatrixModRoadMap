@@ -1,0 +1,50 @@
+{
+  "name": "Matrix Mods",
+  "logo_text": "MATRIX//MODS",
+  "url": "https://matrixmods.dev",
+  "author": "Rick",
+  "updated": "2026-11-03",
+  "minecraft": "1.21.1",
+  "loader": "NeoForge",
+  "description": "Four NeoForge 1.21.1 mods that bring the machine world into Minecraft: a scorched dimension, the Sentinels that hunt you there, and the tech to build machines that walk.",
+
+  "links": {
+    "modrinth": "",
+    "youtube": "",
+    "kofi": "",
+    "github": ""
+  },
+
+  "ads": {
+    "mode": "placeholder",
+    "adsense_client": "",
+    "slots": {
+      "leaderboard": "",
+      "rectangle": "",
+      "in_article": ""
+    }
+  },
+
+  "nav": [
+    { "label": "Mods", "href": "mods/" },
+    { "label": "Wiki", "href": "wiki/" },
+    { "label": "Roadmap", "href": "roadmap/" },
+    { "label": "Devlogs", "href": "devlogs/" },
+    { "label": "Report a bug", "href": "support/" }
+  ],
+
+  "devlogs": [
+    {
+      "title": "Devlog #2",
+      "date": "",
+      "youtube_id": "",
+      "summary": ""
+    },
+    {
+      "title": "Devlog #1",
+      "date": "",
+      "youtube_id": "",
+      "summary": ""
+    }
+  ]
+}

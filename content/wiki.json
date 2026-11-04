@@ -1,0 +1,1234 @@
+{
+  "categories": [
+    {
+      "slug": "blocks",
+      "name": "Blocks",
+      "blurb": "Every block from every mod, with its ID and where to find it."
+    },
+    {
+      "slug": "items",
+      "name": "Items",
+      "blurb": "Tools you hold in your hand."
+    },
+    {
+      "slug": "biomes",
+      "name": "Biomes",
+      "blurb": "The four surface regions of The Real."
+    },
+    {
+      "slug": "structures",
+      "name": "Structures",
+      "blurb": "Pod towers, machine cities, tunnels and ruins."
+    },
+    {
+      "slug": "entities",
+      "name": "Entities",
+      "blurb": "The machines that live in The Real."
+    },
+    {
+      "slug": "commands",
+      "name": "Commands",
+      "blurb": "How to get to The Real, find things and spawn them."
+    }
+  ],
+  "entries": [
+    {
+      "slug": "ash-block",
+      "mod": "desert-of-the-real",
+      "category": "blocks",
+      "name": "Ash Block",
+      "id": "desert_of_the_real:ash_block",
+      "summary": "Loose grey ash that covers the Ash Wastes and the floor of every crater.",
+      "body": [
+        "Ash breaks almost instantly and sounds like sand underfoot. In the Ash Wastes it mixes with scorched earth and rubble in large patches."
+      ],
+      "facts": [
+        [
+          "Hardness",
+          "0.5"
+        ],
+        [
+          "Sound",
+          "Sand"
+        ],
+        [
+          "Found in",
+          "Ash Wastes, Wastelands, craters"
+        ]
+      ],
+      "render": {
+        "type": "cube",
+        "all": "dotr/ash_block.png"
+      }
+    },
+    {
+      "slug": "scorched-earth",
+      "mod": "desert-of-the-real",
+      "category": "blocks",
+      "name": "Scorched Earth",
+      "id": "desert_of_the_real:scorched_earth_block",
+      "summary": "Burnt soil that sits under the ash and forms the ground of the Pod Farms.",
+      "body": [
+        "Every ocean in The Real is filled in with scorched earth, which is why the whole planet is solid ground. Crater walls show it where the ash has been blasted away."
+      ],
+      "facts": [
+        [
+          "Hardness",
+          "0.6"
+        ],
+        [
+          "Sound",
+          "Gravel"
+        ],
+        [
+          "Found in",
+          "Everywhere, under the surface"
+        ]
+      ],
+      "render": {
+        "type": "cube",
+        "all": "dotr/scorched_earth_block.png"
+      }
+    },
+    {
+      "slug": "ruined-concrete",
+      "mod": "desert-of-the-real",
+      "category": "blocks",
+      "name": "Ruined Concrete",
+      "id": "desert_of_the_real:ruined_concrete_block",
+      "summary": "Cracked concrete left over from the cities of the old world.",
+      "body": [
+        "Roofless ruined buildings across the Wastelands and Ash Wastes are built from ruined concrete and ruined metal, with random holes punched through the walls."
+      ],
+      "facts": [
+        [
+          "Hardness",
+          "1.8"
+        ],
+        [
+          "Blast resistance",
+          "6"
+        ],
+        [
+          "Sound",
+          "Stone"
+        ],
+        [
+          "Found in",
+          "Ruined buildings"
+        ]
+      ],
+      "render": {
+        "type": "cube",
+        "all": "dotr/ruined_concrete_block.png"
+      }
+    },
+    {
+      "slug": "ruined-metal",
+      "mod": "desert-of-the-real",
+      "category": "blocks",
+      "name": "Ruined Metal",
+      "id": "desert_of_the_real:ruined_metal_block",
+      "summary": "Rusted plating used in ruins, pod cages and machine structures.",
+      "body": [
+        "Ruined metal forms the walls of the pod cages in the Pod Farms and half of every ruined building. It is the toughest of the natural surface blocks."
+      ],
+      "facts": [
+        [
+          "Hardness",
+          "3.0"
+        ],
+        [
+          "Blast resistance",
+          "6"
+        ],
+        [
+          "Sound",
+          "Metal"
+        ],
+        [
+          "Found in",
+          "Ruins, Pod Farms"
+        ]
+      ],
+      "render": {
+        "type": "cube",
+        "all": "dotr/ruined_metal_block.png"
+      }
+    },
+    {
+      "slug": "dim-light",
+      "mod": "desert-of-the-real",
+      "category": "blocks",
+      "name": "Dim Light",
+      "id": "desert_of_the_real:dim_light_block",
+      "summary": "A weak light panel, the only light inside the pod cages.",
+      "body": [
+        "One dim light hangs on the back wall of every pod cage in the Pod Farms. It glows at light level 7, enough to see by but not enough to stop monsters spawning."
+      ],
+      "facts": [
+        [
+          "Hardness",
+          "1.5"
+        ],
+        [
+          "Light level",
+          "7"
+        ],
+        [
+          "Found in",
+          "Pod Farms"
+        ]
+      ],
+      "render": {
+        "type": "cube",
+        "all": "dotr/dim_light_block.png",
+        "glow": "dotr/dim_light_block_e.png"
+      }
+    },
+    {
+      "slug": "red-machine-lantern",
+      "mod": "desert-of-the-real",
+      "category": "blocks",
+      "name": "Red Machine Lantern",
+      "id": "desert_of_the_real:red_machine_lantern",
+      "summary": "The red machine glow that rings the pod towers.",
+      "body": [
+        "Red machine lanterns light the pod clusters in bands up their sides. They give the Pod Farms their red haze at night."
+      ],
+      "facts": [
+        [
+          "Hardness",
+          "2.0"
+        ],
+        [
+          "Light level",
+          "7"
+        ],
+        [
+          "Sound",
+          "Metal"
+        ],
+        [
+          "Found in",
+          "Pod Farms"
+        ]
+      ],
+      "render": {
+        "type": "cube",
+        "all": "dotr/red_machine_lantern.png",
+        "glow": "dotr/red_machine_lantern_e.png"
+      }
+    },
+    {
+      "slug": "pod-casing",
+      "mod": "desert-of-the-real",
+      "category": "blocks",
+      "name": "Pod Casing",
+      "id": "desert_of_the_real:pod_casing",
+      "summary": "The grey shell of the human cultivation pod towers.",
+      "body": [
+        "Pod towers in the Pod Farms are built from pod casing, with a grid of pod windows across their surface. You need a pickaxe to mine it."
+      ],
+      "facts": [
+        [
+          "Hardness",
+          "1.5"
+        ],
+        [
+          "Blast resistance",
+          "4"
+        ],
+        [
+          "Tool",
+          "Pickaxe"
+        ],
+        [
+          "Found in",
+          "Pod clusters"
+        ]
+      ],
+      "render": {
+        "type": "cube",
+        "all": "dotr/pod_casing.png"
+      }
+    },
+    {
+      "slug": "pod-window",
+      "mod": "desert-of-the-real",
+      "category": "blocks",
+      "name": "Pod Window",
+      "id": "desert_of_the_real:pod_window",
+      "summary": "Dark windows set into the pod towers.",
+      "body": [
+        "Pod windows sit in a grid across the pod casing of every pod tower."
+      ],
+      "facts": [
+        [
+          "Hardness",
+          "0.8"
+        ],
+        [
+          "Blast resistance",
+          "3"
+        ],
+        [
+          "Tool",
+          "Pickaxe"
+        ],
+        [
+          "Found in",
+          "Pod clusters"
+        ]
+      ],
+      "render": {
+        "type": "cube",
+        "all": "dotr/pod_window.png"
+      }
+    },
+    {
+      "slug": "nutrient-fluid",
+      "mod": "desert-of-the-real",
+      "category": "blocks",
+      "name": "Nutrient Fluid",
+      "id": "desert_of_the_real:nutrient_fluid",
+      "summary": "The red fluid that fills the pods. You can walk straight through it.",
+      "body": [
+        "Nutrient fluid has no collision and breaks instantly. It sounds like a honey block when you touch it."
+      ],
+      "facts": [
+        [
+          "Hardness",
+          "0.1"
+        ],
+        [
+          "Collision",
+          "None"
+        ],
+        [
+          "Sound",
+          "Honey block"
+        ],
+        [
+          "Found in",
+          "Pod clusters"
+        ]
+      ],
+      "render": {
+        "type": "cube",
+        "all": "dotr/nutrient_fluid.png"
+      }
+    },
+    {
+      "slug": "raw-electromagnetic-ore",
+      "mod": "desert-of-the-real",
+      "category": "blocks",
+      "name": "Raw Electromagnetic Ore",
+      "id": "desert_of_the_real:raw_electromagnetic_ore",
+      "summary": "An ore meant for the machine roots deep underground.",
+      "notice": "This ore doesn't generate in the world yet, and mining it drops nothing.",
+      "body": [
+        "Raw electromagnetic ore belongs to the Machine Roots underground zone. Give it to yourself with a command to build with it."
+      ],
+      "facts": [
+        [
+          "Hardness",
+          "3.0"
+        ],
+        [
+          "Tool",
+          "Pickaxe"
+        ],
+        [
+          "Found in",
+          "Not generated yet"
+        ]
+      ],
+      "render": {
+        "type": "cube",
+        "all": "dotr/raw_electromagnetic_ore.png"
+      }
+    },
+    {
+      "slug": "conductive-crystal-ore",
+      "mod": "desert-of-the-real",
+      "category": "blocks",
+      "name": "Conductive Crystal Ore",
+      "id": "desert_of_the_real:conductive_crystal_ore",
+      "summary": "A crystal ore meant for the pod underbelly.",
+      "notice": "This ore doesn't generate in the world yet, and mining it drops nothing.",
+      "body": [
+        "Conductive crystal belongs to the Pod Underbelly underground zone, below the Pod Farms."
+      ],
+      "facts": [
+        [
+          "Hardness",
+          "3.0"
+        ],
+        [
+          "Tool",
+          "Pickaxe"
+        ],
+        [
+          "Found in",
+          "Not generated yet"
+        ]
+      ],
+      "render": {
+        "type": "cube",
+        "all": "dotr/conductive_crystal_ore.png"
+      }
+    },
+    {
+      "slug": "scorched-iron-ore",
+      "mod": "desert-of-the-real",
+      "category": "blocks",
+      "name": "Scorched Iron Ore",
+      "id": "desert_of_the_real:scorched_iron_ore",
+      "summary": "Iron ore baked into the scorched ground.",
+      "notice": "This ore doesn't generate in the world yet, and mining it drops nothing.",
+      "body": [
+        "Scorched iron ore is in the creative menu but has no place in world generation yet."
+      ],
+      "facts": [
+        [
+          "Hardness",
+          "3.0"
+        ],
+        [
+          "Tool",
+          "Pickaxe"
+        ],
+        [
+          "Found in",
+          "Not generated yet"
+        ]
+      ],
+      "render": {
+        "type": "cube",
+        "all": "dotr/scorched_iron_ore.png"
+      }
+    },
+    {
+      "slug": "machine-cable",
+      "mod": "desert-of-the-real",
+      "category": "blocks",
+      "name": "Machine Cable",
+      "id": "desert_of_the_real:machine_cable",
+      "summary": "Steel-cased cable with a glowing red energy channel. It runs across the whole planet.",
+      "body": [
+        "Machine cable points along the direction you place it, like a log. The sides show the steel housing and red channel; the ends show the glowing core.",
+        "In the world it generates as bundles 6 blocks wide and 4 tall that follow a grid roughly every 160 blocks, connecting the transmission pylons. In Desert of the Real it is decorative; powered cables are planned for 01 Generators."
+      ],
+      "facts": [
+        [
+          "Hardness",
+          "2.0"
+        ],
+        [
+          "Light level",
+          "7"
+        ],
+        [
+          "Placement",
+          "X, Y or Z axis"
+        ],
+        [
+          "Found in",
+          "Cable network, everywhere"
+        ]
+      ],
+      "render": {
+        "type": "cube",
+        "side": "dotr/machine_cable_side.png",
+        "top": "dotr/machine_cable_end.png",
+        "glow_side": "dotr/machine_cable_side_e.png",
+        "glow_top": "dotr/machine_cable_end_e.png"
+      },
+      "related": [
+        "cable-network-and-pylons"
+      ]
+    },
+    {
+      "slug": "machine-circuit-board",
+      "mod": "desert-of-the-real",
+      "category": "blocks",
+      "name": "Machine Circuit Board",
+      "id": "desert_of_the_real:machine_circuit_board_0",
+      "summary": "Glowing circuit panels that plate the machine cities and tunnel walls.",
+      "body": [
+        "There are three patterns: Machine Circuit Board, Type B and Type C (<code>machine_circuit_board_0</code>, <code>_1</code> and <code>_2</code>). All three glow at light level 7.",
+        "Circuit boards cover the walls, rings and tiers of machine city megastructures and line the machine tunnels."
+      ],
+      "facts": [
+        [
+          "Hardness",
+          "1.5"
+        ],
+        [
+          "Blast resistance",
+          "4"
+        ],
+        [
+          "Light level",
+          "7"
+        ],
+        [
+          "Variants",
+          "3"
+        ],
+        [
+          "Found in",
+          "Machine cities, tunnels"
+        ]
+      ],
+      "render": {
+        "type": "cube",
+        "all": "dotr/machine_circuit_board_0.png",
+        "glow": "dotr/machine_circuit_board_0_e.png"
+      },
+      "gallery": [
+        "dotr/machine_circuit_board_0.png",
+        "dotr/machine_circuit_board_1.png",
+        "dotr/machine_circuit_board_2.png"
+      ]
+    },
+    {
+      "slug": "wastelands",
+      "mod": "desert-of-the-real",
+      "category": "biomes",
+      "name": "Wastelands",
+      "id": "desert_of_the_real:wastelands",
+      "summary": "The most common biome in The Real: a dark, broken plain of ash, rubble and ruins.",
+      "body": [
+        "Wastelands cover about 45% of the surface. The ground is a patchwork of ash, scorched earth, ruined concrete and metal, broken by craters and roofless buildings.",
+        "Machine city megastructures and hollow city blocks also rise out of the Wastelands, and the cable grid and pylons cross it everywhere."
+      ],
+      "facts": [
+        [
+          "Share of map",
+          "About 45%"
+        ],
+        [
+          "Sky",
+          "#1a1a1a"
+        ],
+        [
+          "Fog",
+          "#242424"
+        ]
+      ],
+      "render": {
+        "type": "biome",
+        "sky": "#1a1a1a",
+        "fog": "#242424",
+        "ground": "dotr/ruined_concrete_block.png"
+      },
+      "related": [
+        "craters-and-ruins",
+        "machine-cities",
+        "cable-network-and-pylons",
+        "machine-tunnels"
+      ]
+    },
+    {
+      "slug": "ash-wastes",
+      "mod": "desert-of-the-real",
+      "category": "biomes",
+      "name": "Ash Wastes",
+      "id": "desert_of_the_real:ash_wastes",
+      "summary": "Grey ash dunes under a greenish storm sky.",
+      "body": [
+        "Ash Wastes cover about 25% of the surface. They have the same craters and ruins as the Wastelands, but the ground is mostly ash and the sky has a sickly green tint."
+      ],
+      "facts": [
+        [
+          "Share of map",
+          "About 25%"
+        ],
+        [
+          "Sky",
+          "#343c34"
+        ],
+        [
+          "Fog",
+          "#363920"
+        ]
+      ],
+      "render": {
+        "type": "biome",
+        "sky": "#343c34",
+        "fog": "#363920",
+        "ground": "dotr/ash_block.png"
+      },
+      "related": [
+        "craters-and-ruins",
+        "cable-network-and-pylons"
+      ]
+    },
+    {
+      "slug": "pod-farms",
+      "mod": "desert-of-the-real",
+      "category": "biomes",
+      "name": "Pod Farms",
+      "id": "desert_of_the_real:pod_farms",
+      "summary": "Fields of human cultivation pods under a blood-red sky.",
+      "body": [
+        "Pod Farms cover about 15% of the surface. Scorched earth replaces the ash, rows of open pod cages stand on the ground, and clusters of pod towers rise between them, ringed in red machine light."
+      ],
+      "facts": [
+        [
+          "Share of map",
+          "About 15%"
+        ],
+        [
+          "Sky",
+          "#330808"
+        ],
+        [
+          "Fog",
+          "#330808"
+        ]
+      ],
+      "render": {
+        "type": "biome",
+        "sky": "#330808",
+        "fog": "#330808",
+        "ground": "dotr/scorched_earth_block.png"
+      },
+      "related": [
+        "pod-towers"
+      ]
+    },
+    {
+      "slug": "machine-city",
+      "mod": "desert-of-the-real",
+      "category": "biomes",
+      "name": "Machine City",
+      "id": "desert_of_the_real:machine_city",
+      "summary": "A violet-lit megastructure platform where the land itself has been paved over.",
+      "body": [
+        "Machine City covers about 15% of the surface. All vegetation is stripped, the top of the terrain is replaced with a machine platform laced with cable, and dense clusters of towers grow on top."
+      ],
+      "facts": [
+        [
+          "Share of map",
+          "About 15%"
+        ],
+        [
+          "Sky",
+          "#4b4554"
+        ],
+        [
+          "Fog",
+          "#4d495d"
+        ]
+      ],
+      "render": {
+        "type": "biome",
+        "sky": "#4b4554",
+        "fog": "#4d495d",
+        "ground": "dotr/machine_circuit_board_1.png"
+      },
+      "related": [
+        "machine-cities"
+      ]
+    },
+    {
+      "slug": "pod-towers",
+      "mod": "desert-of-the-real",
+      "category": "structures",
+      "name": "Pod Towers",
+      "id": "pod_cluster, pod_structures",
+      "summary": "Where the machines grow people: pod cages and towers in the Pod Farms.",
+      "body": [
+        "Pod cages are 3×3 open boxes of ruined metal on an ash floor, laid out in grids, each with one dim light on its back wall.",
+        "Every 160 blocks or so a pod cluster activates: 4 to 9 towers of pod casing covered in pod windows, with rings of red machine lanterns and nutrient fluid inside."
+      ],
+      "facts": [
+        [
+          "Biome",
+          "Pod Farms"
+        ],
+        [
+          "Blocks",
+          "Pod casing, pod window, red machine lantern, nutrient fluid"
+        ]
+      ],
+      "render": {
+        "type": "cube",
+        "all": "dotr/pod_casing.png"
+      },
+      "related": [
+        "pod-farms",
+        "pod-casing",
+        "pod-window",
+        "nutrient-fluid"
+      ]
+    },
+    {
+      "slug": "machine-cities",
+      "mod": "desert-of-the-real",
+      "category": "structures",
+      "name": "Machine Cities",
+      "id": "machine_city_struct, machine_city_cluster, city_buildings",
+      "summary": "Machine megastructures: dome processors, tower clusters and circuit-plated platforms.",
+      "body": [
+        "Machine city megastructures come in three main forms, such as the dome processor (a platform, a hemisphere dome and an orbital ring), with smaller structures overlapping them. Circuit boards plate their walls, rings and tiers.",
+        "In the Machine City biome, clusters of 8 to 20 towers stand within 60 blocks of each other, joined at ground level by metal traces. Hollow city blocks two to eight floors high also appear in the Wastelands."
+      ],
+      "facts": [
+        [
+          "Biomes",
+          "Machine City, Wastelands"
+        ],
+        [
+          "Blocks",
+          "Machine circuit board, ruined metal"
+        ]
+      ],
+      "render": {
+        "type": "cube",
+        "all": "dotr/machine_circuit_board_2.png",
+        "glow": "dotr/machine_circuit_board_2_e.png"
+      },
+      "related": [
+        "machine-city",
+        "machine-circuit-board"
+      ]
+    },
+    {
+      "slug": "machine-tunnels",
+      "mod": "desert-of-the-real",
+      "category": "structures",
+      "name": "Machine Tunnels",
+      "id": "tunnel_system, tunnel_entrance",
+      "summary": "Hovercraft-sized tunnels under the whole planet, with access shafts down from the surface.",
+      "body": [
+        "The main tunnel network runs at Y 0 in three sizes: micro tunnels every 4 chunks (about 24 blocks across), main tunnels every 8 chunks (about 36) and arteries every 16 chunks (about 60).",
+        "Access shafts drop from the surface into the network. Circuit boards and cables line the tunnel walls."
+      ],
+      "facts": [
+        [
+          "Depth",
+          "Y 0"
+        ],
+        [
+          "Widest tunnel",
+          "About 60 blocks"
+        ],
+        [
+          "Biomes",
+          "All surface biomes"
+        ]
+      ],
+      "render": {
+        "type": "cube",
+        "all": "dotr/machine_circuit_board_0.png",
+        "glow": "dotr/machine_circuit_board_0_e.png"
+      },
+      "related": [
+        "machine-circuit-board",
+        "machine-cable"
+      ]
+    },
+    {
+      "slug": "cable-network-and-pylons",
+      "mod": "desert-of-the-real",
+      "category": "structures",
+      "name": "Cable Network and Pylons",
+      "id": "cable_network, machine_pylon",
+      "summary": "A planet-wide grid of cable bundles carried by giant transmission pylons.",
+      "body": [
+        "Cable routes follow a grid about every 160 blocks, with roughly two-thirds of the rows and columns active so the pattern never looks perfectly regular. Each route is a bundle of machine cable 6 blocks wide and 4 tall.",
+        "Transmission pylons 30 to 70 blocks tall stand along the grid, with horizontal arms like industrial power towers."
+      ],
+      "facts": [
+        [
+          "Biomes",
+          "All surface biomes"
+        ],
+        [
+          "Pylon height",
+          "30 to 70 blocks"
+        ]
+      ],
+      "render": {
+        "type": "cube",
+        "side": "dotr/machine_cable_side.png",
+        "top": "dotr/machine_cable_end.png",
+        "glow_side": "dotr/machine_cable_side_e.png",
+        "glow_top": "dotr/machine_cable_end_e.png"
+      },
+      "related": [
+        "machine-cable"
+      ]
+    },
+    {
+      "slug": "craters-and-ruins",
+      "mod": "desert-of-the-real",
+      "category": "structures",
+      "name": "Craters and Ruins",
+      "id": "crater, ruined_building",
+      "summary": "Blast craters and roofless buildings left from the war.",
+      "body": [
+        "Craters are bowls 4 to 20 blocks across with ash on the floor and scorched earth in the walls.",
+        "Ruined buildings are open shells of ruined concrete and metal, 3 to 8 blocks tall, with holes blown through the walls."
+      ],
+      "facts": [
+        [
+          "Biomes",
+          "Wastelands, Ash Wastes"
+        ],
+        [
+          "Crater radius",
+          "4 to 20 blocks"
+        ]
+      ],
+      "render": {
+        "type": "cube",
+        "all": "dotr/ruined_concrete_block.png"
+      },
+      "related": [
+        "wastelands",
+        "ash-wastes",
+        "ruined-concrete",
+        "ruined-metal"
+      ]
+    },
+    {
+      "slug": "underground-zones",
+      "mod": "desert-of-the-real",
+      "category": "structures",
+      "name": "Underground Zones",
+      "id": "underground_pocket, cave_*",
+      "summary": "Hidden pockets of the old Earth and machine-made caverns deep below the surface.",
+      "notice": "The underground zones are built but don't generate in the world yet.",
+      "body": [
+        "Six underground zones are designed: lush and deep dark remnant pockets (spheres 25 to 55 blocks across below Y -30, left over from the old Earth), the machine roots, the pod underbelly, the tunnel network and the void deep.",
+        "They are where Desert of the Real's ores will come from once they generate."
+      ],
+      "facts": [
+        [
+          "Depth",
+          "Below Y -30"
+        ],
+        [
+          "Status",
+          "Not generated yet"
+        ]
+      ],
+      "render": {
+        "type": "cube",
+        "all": "dotr/raw_electromagnetic_ore.png"
+      },
+      "related": [
+        "raw-electromagnetic-ore",
+        "conductive-crystal-ore"
+      ]
+    },
+    {
+      "slug": "sentinel",
+      "mod": "sentinels",
+      "category": "entities",
+      "name": "Sentinel",
+      "id": "matrixsentinels:sentinel",
+      "summary": "An armoured machine that scuttles on ten tentacle legs, swims through the air like a squid, and hunts in swarms.",
+      "notice": "Sentinels aren't released yet. Their stats and behaviour may still change.",
+      "body": [
+        "Close to the ground, a Sentinel walks: all ten tentacles find solid footing and step by themselves, half at a time, over slopes, steps and drops. Higher up, it lets go and every tentacle swims like a squid.",
+        "When it spots a player within 48 blocks, it runs at them on its legs as fast as a sprinting player. If you take to the air or move fast, it flies after you at up to 20 blocks per second, about as fast as an Elytra glide. Once in reach it strikes down over its own body with its top four tentacles.",
+        "Three or more Sentinels close together form a swarm. The swarm roams the sky as a loose, churning flock that keeps its distance. When it finds prey it surrounds it, and two at a time break away to dive in and strike.",
+        "Sentinels spawn in the dark on the surface biomes of Desert of the Real, one or two at a time. With Desert of the Real not installed, use the spawn egg or a command."
+      ],
+      "facts": [
+        [
+          "Health",
+          "40 (20 hearts)"
+        ],
+        [
+          "Attack",
+          "6"
+        ],
+        [
+          "Armor",
+          "4"
+        ],
+        [
+          "Detection range",
+          "48 blocks"
+        ],
+        [
+          "Speed",
+          "5.8 blocks/s on foot, 11–20 in the air"
+        ],
+        [
+          "Knockback resistance",
+          "40%"
+        ],
+        [
+          "Spawns",
+          "Desert of the Real surface, in the dark"
+        ]
+      ],
+      "render": {
+        "type": "image",
+        "img": "sentinels/sentinel-render.webp",
+        "alt": "The Sentinel standing on its six tentacle legs"
+      },
+      "related": [
+        "commands-sentinels"
+      ]
+    },
+    {
+      "slug": "brain-controller",
+      "mod": "legs-and-coils",
+      "category": "blocks",
+      "name": "Brain Controller",
+      "id": "aeronautics_ik:brain_controller",
+      "summary": "The brain of one leg. It moves linked swivel bearings so the foot steps to solid ground.",
+      "body": [
+        "Link swivel bearings to a Brain Controller with the Link Controller to form one leg. The brain casts a probe ahead to find ground, then solves two-bone inverse kinematics and drives the bearings so the foot lands there.",
+        "The IK is solved in the machine's own frame, so a leg keeps working when the body tilts. Right-click the block to adjust its settings. Put several brains next to a Gait Controller to walk with more than one leg."
+      ],
+      "facts": [
+        [
+          "Needs",
+          "Swivel bearings from Create Aeronautics"
+        ],
+        [
+          "Linked with",
+          "Link Controller"
+        ],
+        [
+          "Settings",
+          "Right-click"
+        ]
+      ],
+      "render": {
+        "type": "cube",
+        "side": "lnc/brain_controller_side_active.png",
+        "top": "lnc/brain_controller_top_active.png"
+      },
+      "related": [
+        "gait-controller",
+        "link-controller",
+        "probe-mover"
+      ]
+    },
+    {
+      "slug": "gait-controller",
+      "mod": "legs-and-coils",
+      "category": "blocks",
+      "name": "Gait Controller",
+      "id": "aeronautics_ik:gait_clock",
+      "summary": "Times up to four legs so the machine always keeps feet on the ground.",
+      "body": [
+        "Place Brain Controllers against the Gait Controller's four sides (north, south, east and west). It finds them by itself every second.",
+        "A redstone signal into the top switches walking on and off. While on, it swings one leg at a time in turn, and waits before the next swing if fewer than half the feet are planted. With the signal off, every leg holds its position."
+      ],
+      "facts": [
+        [
+          "Legs",
+          "Up to 4"
+        ],
+        [
+          "On/off",
+          "Redstone on the top face"
+        ],
+        [
+          "Settings",
+          "Right-click"
+        ]
+      ],
+      "render": {
+        "type": "cube",
+        "side": "lnc/gait_clock_side_active.png",
+        "top": "lnc/gait_clock_top_active.png"
+      },
+      "related": [
+        "brain-controller"
+      ]
+    },
+    {
+      "slug": "electro-lift-coil",
+      "mod": "legs-and-coils",
+      "category": "blocks",
+      "name": "Electro Lift Coil",
+      "id": "aeronautics_ik:electro_lift_coil",
+      "summary": "A directional electromagnetic thruster.",
+      "body": [
+        "The coil faces the way you place it, like a piston, and pushes the machine in that direction. Redstone strength from 0 to 15 sets the thrust.",
+        "A coil placed away from the machine's centre also turns it, so a few coils give you full attitude control. Right-click to adjust its settings."
+      ],
+      "facts": [
+        [
+          "Power",
+          "Redstone 0 to 15"
+        ],
+        [
+          "Directions",
+          "6"
+        ],
+        [
+          "Settings",
+          "Right-click"
+        ]
+      ],
+      "render": {
+        "type": "flat",
+        "img": "lnc/electro_lift_coil_on_.png"
+      },
+      "related": [
+        "heavy-electro-lift",
+        "superconductor"
+      ]
+    },
+    {
+      "slug": "heavy-electro-lift",
+      "mod": "legs-and-coils",
+      "category": "blocks",
+      "name": "Heavy Electro Lift",
+      "id": "aeronautics_ik:heavy_electro_lift",
+      "summary": "A 3×3 lift motor with eight times the thrust of an Electro Lift Coil.",
+      "body": [
+        "The Heavy Electro Lift works like the Electro Lift Coil but pushes eight times harder: 2,400 N at full redstone signal. Use it to lift heavy machines."
+      ],
+      "facts": [
+        [
+          "Thrust",
+          "2,400 N at signal 15"
+        ],
+        [
+          "Size",
+          "3×3 disc"
+        ],
+        [
+          "Power",
+          "Redstone 0 to 15"
+        ]
+      ],
+      "render": {
+        "type": "flat",
+        "img": "lnc/heavy_electro_lift_on_.png"
+      },
+      "related": [
+        "electro-lift-coil"
+      ]
+    },
+    {
+      "slug": "superconductor",
+      "mod": "legs-and-coils",
+      "category": "blocks",
+      "name": "Superconductor",
+      "id": "aeronautics_ik:superconductor",
+      "summary": "A levitating block that lifts ten times as hard as Levitite.",
+      "body": [
+        "Superconductors use Sable's floating physics. Their lift cancels gravity smoothly without overshooting, even when they sit off-centre on the machine. They hum and crackle with an electromagnetic glow."
+      ],
+      "facts": [
+        [
+          "Lift",
+          "10× Levitite"
+        ],
+        [
+          "Needs",
+          "Sable"
+        ]
+      ],
+      "render": {
+        "type": "cube",
+        "all": "lnc/superconductor.png",
+        "glow": "lnc/superconductor_emisive.png"
+      },
+      "related": [
+        "electro-lift-coil",
+        "advanced-gyroscope"
+      ]
+    },
+    {
+      "slug": "advanced-gyroscope",
+      "mod": "legs-and-coils",
+      "category": "blocks",
+      "name": "Advanced Gyroscope",
+      "id": "aeronautics_ik:advanced_gyroscope",
+      "summary": "Keeps a machine upright, or locks it to the angle it had when switched on.",
+      "body": [
+        "Gyroscope mode keeps the machine's up pointing up while leaving it free to turn left and right.",
+        "Inertial Damper mode takes a snapshot of the machine's angle when the redstone signal turns on and holds that exact angle on all three axes. Switch it on while a walker is level to keep the body steady over uneven steps.",
+        "Redstone strength from 0 to 15 sets how hard it corrects. Several gyroscopes on one machine add together."
+      ],
+      "facts": [
+        [
+          "Modes",
+          "Gyroscope, Inertial Damper"
+        ],
+        [
+          "Power",
+          "Redstone 0 to 15"
+        ],
+        [
+          "Settings",
+          "Right-click"
+        ]
+      ],
+      "render": {
+        "type": "flat",
+        "img": "lnc/advanced_gyroscope.png"
+      },
+      "related": [
+        "brain-controller",
+        "superconductor"
+      ]
+    },
+    {
+      "slug": "velocity-interface",
+      "mod": "legs-and-coils",
+      "category": "blocks",
+      "name": "Velocity Interface",
+      "id": "aeronautics_ik:velocity_interface",
+      "summary": "A retro CRT monitor that shows your machine's live speed.",
+      "body": [
+        "Place it on a machine and its screen shows the velocity on X, Y and Z in km/h plus the total speed. It needs no linking."
+      ],
+      "facts": [
+        [
+          "Shows",
+          "X, Y, Z and total speed (km/h)"
+        ],
+        [
+          "Linking",
+          "None"
+        ]
+      ],
+      "render": {
+        "type": "cube",
+        "side": "lnc/velocity_interface_side.png",
+        "top": "lnc/velocity_interface_top.png",
+        "front": "lnc/velocity_interface_screen.png"
+      }
+    },
+    {
+      "slug": "link-controller",
+      "mod": "legs-and-coils",
+      "category": "items",
+      "name": "Link Controller",
+      "id": "aeronautics_ik:link_controller",
+      "summary": "Connects swivel bearings to a Brain Controller.",
+      "body": [
+        "<b>Right-click a Brain Controller</b> to select it.",
+        "<b>Right-click a swivel bearing</b> to add it to the selected brain's leg.",
+        "<b>Shift + right-click a bearing</b> to remove it from the leg.",
+        "<b>Shift + right-click anything else</b> to clear the selection."
+      ],
+      "facts": [
+        [
+          "Used on",
+          "Brain Controller, swivel bearings"
+        ]
+      ],
+      "render": {
+        "type": "none"
+      },
+      "related": [
+        "brain-controller"
+      ]
+    },
+    {
+      "slug": "probe-mover",
+      "mod": "legs-and-coils",
+      "category": "items",
+      "name": "Probe Mover",
+      "id": "aeronautics_ik:probe_mover",
+      "summary": "A design tool that shows and moves a leg's foot probe.",
+      "body": [
+        "<b>Right-click a Brain Controller</b> to link the tool to it. The item glows while linked.",
+        "<b>Right-click anywhere else</b> to move the probe to where you're looking.",
+        "<b>Shift + right-click</b> to show or hide the overlay. It draws the whole leg: bearings, probe origin, planted foot, ideal foot, step arc and step range."
+      ],
+      "facts": [
+        [
+          "Used on",
+          "Brain Controller"
+        ]
+      ],
+      "render": {
+        "type": "none"
+      },
+      "related": [
+        "brain-controller"
+      ]
+    },
+    {
+      "slug": "commands-desert-of-the-real",
+      "mod": "desert-of-the-real",
+      "category": "commands",
+      "name": "Commands: Desert of the Real",
+      "id": "",
+      "summary": "There's no portal yet, so you reach The Real with a command. Cheats must be on.",
+      "commands": [
+        {
+          "cmd": "/execute in desert_of_the_real:the_real run spreadplayers ~ ~ 0 1 false @s",
+          "what": "Go to The Real and land safely on the surface."
+        },
+        {
+          "cmd": "/execute in minecraft:overworld run spreadplayers ~ ~ 0 1 false @s",
+          "what": "Go back to the Overworld."
+        },
+        {
+          "cmd": "/locate biome desert_of_the_real:machine_city",
+          "what": "Find the nearest Machine City. Swap in wastelands, ash_wastes or pod_farms."
+        },
+        {
+          "cmd": "/give @s desert_of_the_real:machine_cable 64",
+          "what": "Give yourself a block. Use any block ID from the wiki."
+        }
+      ],
+      "body": [],
+      "facts": [
+        [
+          "Dimension ID",
+          "desert_of_the_real:the_real"
+        ]
+      ],
+      "render": {
+        "type": "none"
+      }
+    },
+    {
+      "slug": "commands-sentinels",
+      "mod": "sentinels",
+      "category": "commands",
+      "name": "Commands: Sentinels",
+      "id": "",
+      "summary": "Summon a Sentinel anywhere to test it. The spawn egg is in the Spawn Eggs tab.",
+      "commands": [
+        {
+          "cmd": "/summon matrixsentinels:sentinel ~ ~1 ~",
+          "what": "Spawn a Sentinel where you stand."
+        },
+        {
+          "cmd": "/give @s matrixsentinels:sentinel_spawn_egg",
+          "what": "Give yourself a Sentinel spawn egg."
+        },
+        {
+          "cmd": "/kill @e[type=matrixsentinels:sentinel]",
+          "what": "Remove every Sentinel."
+        }
+      ],
+      "body": [],
+      "facts": [
+        [
+          "Entity ID",
+          "matrixsentinels:sentinel"
+        ]
+      ],
+      "render": {
+        "type": "none"
+      },
+      "related": [
+        "sentinel"
+      ]
+    }
+  ]
+}
