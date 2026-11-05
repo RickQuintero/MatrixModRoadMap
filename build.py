@@ -1,4 +1,4 @@
-"""Build the Matrix Mods website.
+"""Build the Matrix Workshop website.
 
     python build.py
 
@@ -80,7 +80,9 @@ def ad(slot, d):
                 f'data-ad-client="{e(ads["adsense_client"])}" data-ad-slot="{e(ads["slots"][slot])}" '
                 f'data-ad-format="auto" data-full-width-responsive="true"></ins>'
                 f'<script>(adsbygoogle=window.adsbygoogle||[]).push({{}});</script></div>')
-    return f'<div class="ad ad--{slot} ad--placeholder" aria-hidden="true">Ad</div>'
+    if ads["mode"] == "placeholder":
+        return f'<div class="ad ad--{slot} ad--placeholder" aria-hidden="true">Ad</div>'
+    return ""  # AdSense not set up yet (or this slot has no unit): show nothing
 
 
 def img(path, d):
@@ -165,8 +167,13 @@ def layout(path, title, body, d, description="", active="", scripts=()):
         f'<a href="{up(d)}{n["href"]}"{" aria-current=page" if n["label"] == active else ""}>{e(n["label"])}</a>'
         for n in SITE["nav"])
     modrinth = SITE["links"].get("modrinth")
-    nav_cta = (f'<a class="btn btn--primary btn--small" href="{e(modrinth)}" rel="noopener">Get on Modrinth</a>'
-               if modrinth else f'<a class="btn btn--primary btn--small" href="{up(d)}mods/">Get the mods</a>')
+    early = next((s for s in SITE.get("shop", []) if s["primary"]), None)
+    if modrinth:
+        nav_cta = f'<a class="btn btn--primary btn--small" href="{e(modrinth)}" rel="noopener">Get on Modrinth</a>'
+    elif early:
+        nav_cta = f'<a class="btn btn--primary btn--small" href="{e(early["url"])}" rel="noopener">Early Access</a>'
+    else:
+        nav_cta = f'<a class="btn btn--primary btn--small" href="{up(d)}mods/">Get the mods</a>'
     script_tags = "".join(f'<script src="{up(d)}static/js/{s}" defer></script>' for s in ("site.js", *scripts))
     footer_links = "".join(
         f'<a href="{e(SITE["links"][k])}" rel="noopener">{label}</a>'
@@ -218,7 +225,7 @@ def layout(path, title, body, d, description="", active="", scripts=()):
       {nav}{footer_links}<a href="{up(d)}privacy/">Privacy</a>
     </nav>
   </div>
-  <p class="wrap footer__legal">Matrix Mods is a fan project. It is not affiliated with or endorsed by Warner Bros.
+  <p class="wrap footer__legal">{e(SITE['name'])} is a fan project. It is not affiliated with or endorsed by Warner Bros.
   Not an official Minecraft product; not approved by or associated with Mojang or Microsoft.
   Updated {e(SITE['updated'])}.</p>
 </footer>
@@ -283,35 +290,93 @@ def entry_card(entry, d, show_mod=True):
 
 # ── Pages ────────────────────────────────────────────────────────────────────
 
+def video_card(v, heading="h3"):
+    return (f'<article class="devlog"><div class="video" data-yt="{e(v["youtube_id"])}"><button type="button" class="video__play" '
+            f'style="background-image:url(https://i.ytimg.com/vi/{e(v["youtube_id"])}/hqdefault.jpg)">'
+            f'<span>Play {e(v["title"])}</span></button></div><{heading}>{e(v["title"])}</{heading}>'
+            f'{"<time>" + e(v["date"]) + "</time>" if v["date"] else ""}'
+            f'{"<p>" + e(v["summary"]) + "</p>" if v["summary"] else ""}</article>')
+
+
+def countdown():
+    """Counts down to the public release on the visitor's own clock; the date shows in their time zone."""
+    r = SITE.get("release")
+    if not r:
+        return ""
+    units = "".join(f'<div class="count__unit"><span class="count__num" data-unit="{u}">--</span>'
+                    f'<span class="count__label">{u}</span></div>' for u in ("days", "hours", "minutes", "seconds"))
+    return (f'<div class="count" data-release="{e(r["date"])}" data-after="{e(r["after"])}">'
+            f'<p class="count__title">{e(r["label"])}: <time datetime="{e(r["date"])}">25 November 2026</time></p>'
+            f'<div class="count__units" role="timer" aria-label="Time until the public release">{units}</div></div>')
+
+
+def shop_card(item):
+    cls = "btn btn--primary" if item["primary"] else "btn btn--ghost"
+    return (f'<article class="shop{" shop--main" if item["primary"] else ""}">'
+            f'<a class="shop__img" href="{e(item["url"])}" rel="noopener" tabindex="-1" aria-hidden="true">'
+            f'<img src="{e(item["image"])}" alt="" loading="lazy" width="640" height="360"></a>'
+            f'<div class="shop__body"><h3>{e(item["title"])}</h3><p>{e(item["summary"])}</p>'
+            f'<a class="{cls}" href="{e(item["url"])}" rel="noopener">{e(item["button"])} on Ko-fi</a></div></article>')
+
+
 def build_home():
     d = 0
     links = SITE["links"]
-    primary = (f'<a class="btn btn--primary btn--big" href="{e(links["modrinth"])}" rel="noopener">Download on Modrinth</a>'
-               if links.get("modrinth") else '<a class="btn btn--primary btn--big" href="mods/">Browse the mods</a>')
-    secondary = (f'<a class="btn btn--ghost btn--big" href="{e(links["youtube"])}" rel="noopener">Watch the devlogs</a>'
-                 if links.get("youtube") else '<a class="btn btn--ghost btn--big" href="roadmap/">See the roadmap</a>')
-    phases = "".join(phase_card(m, d) for m in sorted(MODS, key=lambda m: m["phase"]))
-    devlog = next((v for v in SITE["devlogs"] if v["youtube_id"]), None)
-    if devlog:
-        video = (f'<div class="video" data-yt="{e(devlog["youtube_id"])}"><button type="button" class="video__play" '
-                 f'style="background-image:url(https://i.ytimg.com/vi/{e(devlog["youtube_id"])}/hqdefault.jpg)">'
-                 f'<span>Play {e(devlog["title"])}</span></button></div><h3>{e(devlog["title"])}</h3>')
+    early = next((s for s in SITE.get("shop", []) if s["primary"]), None)
+    if links.get("modrinth"):
+        primary = f'<a class="btn btn--primary btn--big" href="{e(links["modrinth"])}" rel="noopener">Download on Modrinth</a>'
+    elif early:
+        primary = f'<a class="btn btn--primary btn--big" href="{e(early["url"])}" rel="noopener">Get Early Access on Ko-fi</a>'
     else:
-        video = ('<div class="video video--empty"><p>Devlog videos will appear here. '
-                 'Follow along on the <a href="roadmap/">roadmap</a> in the meantime.</p></div>')
+        primary = '<a class="btn btn--primary btn--big" href="mods/">Browse the mods</a>'
+    vids = [v for v in SITE["devlogs"] if v["youtube_id"]]
+    secondary = ('<a class="btn btn--ghost btn--big" href="#devlogs">Watch the devlogs</a>' if vids
+                 else '<a class="btn btn--ghost btn--big" href="roadmap/">See the roadmap</a>')
+    phases = "".join(phase_card(m, d) for m in sorted(MODS, key=lambda m: m["phase"]))
+    shop = "".join(shop_card(s) for s in SITE.get("shop", []))
+    shop_section = f"""
+<section class="wrap section">
+  <div class="section__head">
+    <h2>Play it before everyone else</h2>
+    <p>The mods go public on Modrinth on 25 November, free. Early Access on Ko-fi lets you play now and helps keep the project going.</p>
+  </div>
+  <div class="shops">{shop}</div>
+</section>""" if shop else ""
+    videos = (f'<div class="devlogs">{"".join(video_card(v) for v in vids)}</div>' if vids else
+              '<div class="video video--empty"><p>Devlog videos will appear here.</p></div>')
+    yt = links.get("youtube")
+    channel = f'<p><a class="more" href="{e(yt)}" rel="noopener">More on the YouTube channel</a></p>' if yt else ""
     starters = ["commands-desert-of-the-real", "machine-cable", "brain-controller", "sentinel", "pod-farms", "superconductor"]
     start_cards = "".join(entry_card(ENTRY_BY_SLUG[s], d) for s in starters if s in ENTRY_BY_SLUG)
     open_issues = [(m, i) for m in MODS for i in m["issues"] if i["kind"] in ("crash", "bug") and i["status"] != "fixed"]
     issues = issues_list([i for _, i in open_issues][:3]) if open_issues else ""
+    issues_section = f"""
+<section class="wrap section">
+  <div class="section__head">
+    <h2>Known problems</h2>
+    <p>Hit something broken? Check here first, then <a href="support/">report it</a>.</p>
+  </div>
+  {issues}
+</section>""" if issues else ""
     body = f"""
 <section class="hero">
   <canvas class="hero__rain" aria-hidden="true"></canvas>
   <div class="wrap hero__inner">
     <h1>Welcome to the<br> desert of the real.</h1>
     <p class="hero__lede">{e(SITE['description'])}</p>
+    {countdown()}
     <div class="hero__cta">{primary}{secondary}</div>
     <p class="hero__meta">Built for Minecraft {e(SITE['minecraft'])} on {e(SITE['loader'])}.</p>
   </div>
+</section>
+{shop_section}
+<section class="wrap section" id="devlogs">
+  <div class="section__head">
+    <h2>Devlogs</h2>
+    <p>How the walking machines and the machine world are being built, one video at a time.</p>
+  </div>
+  {videos}
+  {channel}
 </section>
 <div class="wrap">{ad("leaderboard", d)}</div>
 <section class="wrap section">
@@ -321,26 +386,14 @@ def build_home():
   </div>
   <div class="phases">{phases}</div>
 </section>
-<section class="wrap section split">
-  <div>
-    <h2>Latest devlog</h2>
-    {video}
-  </div>
-  <div>
-    <h2>Start with the wiki</h2>
-    <div class="cards cards--compact">{start_cards}</div>
-    <p><a class="more" href="wiki/">Open the full wiki</a></p>
-  </div>
-</section>
 <section class="wrap section">
-  <div class="section__head">
-    <h2>Known problems</h2>
-    <p>Hit something broken? Check here first, then <a href="support/">report it</a>.</p>
-  </div>
-  {issues}
+  <h2>Start with the wiki</h2>
+  <div class="cards">{start_cards}</div>
+  <p><a class="more" href="wiki/">Open the full wiki</a></p>
 </section>
+{issues_section}
 """
-    write("index.html", layout("index.html", SITE["name"], body, d, scripts=("rain.js",)))
+    write("index.html", layout("index.html", SITE["name"], body, d, scripts=("rain.js", "countdown.js")))
 
 
 def build_mods_index():
@@ -554,12 +607,7 @@ def build_devlogs():
     d = 1
     vids = [v for v in SITE["devlogs"] if v["youtube_id"]]
     if vids:
-        cards = "".join(
-            f'<article class="devlog"><div class="video" data-yt="{e(v["youtube_id"])}"><button type="button" class="video__play" '
-            f'style="background-image:url(https://i.ytimg.com/vi/{e(v["youtube_id"])}/hqdefault.jpg)">'
-            f'<span>Play {e(v["title"])}</span></button></div><h2>{e(v["title"])}</h2>'
-            f'{"<time>" + e(v["date"]) + "</time>" if v["date"] else ""}'
-            f'{"<p>" + e(v["summary"]) + "</p>" if v["summary"] else ""}</article>' for v in vids)
+        cards = "".join(video_card(v, "h2") for v in vids)
         listing = f'<div class="devlogs">{cards}</div>'
     else:
         yt = SITE["links"].get("youtube")
@@ -634,7 +682,7 @@ def build_privacy():
 </section>
 """
     write("privacy/index.html", layout("privacy/index.html", "Privacy", body, d,
-                                       description="What the Matrix Mods website collects, and why."))
+                                       description=f"What the {SITE['name']} website collects, and why."))
 
 
 def build_404():

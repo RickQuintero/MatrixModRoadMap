@@ -1,6 +1,6 @@
-# Matrix Mods website
+# Matrix Workshop website
 
-The landing page, roadmap and wiki for the Matrix mods (matrixmods.dev). A static site: content lives in
+The landing page, roadmap and wiki for the Matrix mods (matrixworkshop.dev). A static site: content lives in
 JSON files, and `build.py` turns them into plain HTML pages in `public/`. No server, no framework, no
 dependencies beyond Python 3.8+.
 
@@ -56,23 +56,38 @@ After any edit, run `python build.py` and bump `updated` in `content/site.json`.
 
 ## Publishing on Cloudflare Pages
 
-1. Push this folder to a GitHub repository.
+1. Push this folder to a GitHub repository (it's `RickQuintero/MatrixModRoadMap`).
 2. In Cloudflare: Workers & Pages → Create → Pages → connect the repository.
-3. Build command `python build.py`, build output directory `public`.
-4. Add the custom domain `matrixmods.dev` under the project's Custom domains tab.
+3. Production branch: the branch you want live (merge your work into it first). Build command `python build.py`,
+   build output directory `public`. No environment variables needed.
+4. Buy or move `matrixworkshop.dev` to Cloudflare (Domain Registration → Register), then add it under the Pages
+   project's Custom domains tab. Add `www.matrixworkshop.dev` too; Cloudflare creates the DNS records for both.
 
-Every push to the repository then rebuilds and publishes the site. `.dev` domains only work over HTTPS, which
+Every push to the production branch rebuilds and publishes the site. `.dev` domains only work over HTTPS, which
 Cloudflare handles automatically.
+
+## Release countdown and Ko-fi links
+
+`content/site.json`:
+
+- `release.date`: when the countdown on the home page reaches zero (UTC, ISO format). Visitors see it in their own
+  time zone. After that it shows `release.after` instead.
+- `shop`: the Ko-fi cards under the hero. The one with `"primary": true` is also the hero's main button until
+  `links.modrinth` is filled in; then the hero button becomes "Download on Modrinth".
+- `devlogs`: YouTube videos, newest first. Only the video ID is needed (the part after `v=`).
 
 ## Turning on ads (Google AdSense)
 
-The pages already have ad slots: a banner under the home hero and on list pages, one inside each article, and a
-300×250 box in the side column. While `ads.mode` is `placeholder` they show as dashed boxes; set it to `off` to hide them.
+The pages have ad slots: a banner under the home devlogs and on list pages, one inside each article, and a
+300×250 box in the side column. `ads.mode` is `adsense`; until a publisher ID is set, nothing shows. Use
+`placeholder` to see the slots as dashed boxes, or `off` to remove them.
 
-1. Apply for AdSense with `https://matrixmods.dev` once the site is live and has its wiki content.
+1. Apply for AdSense with `https://matrixworkshop.dev` once the site is live.
    AdSense won't accept a `*.github.io` or `*.pages.dev` address.
-2. When approved, put your publisher ID (`ca-pub-…`) in `ads.adsense_client`, create three ad units and put their
-   slot IDs in `ads.slots`, then set `ads.mode` to `adsense`.
-3. In AdSense, turn on Google's consent message for the EEA, UK and Switzerland (Privacy & messaging). The privacy
+2. Put your publisher ID (`ca-pub-…`) in `ads.adsense_client` and rebuild. That adds Google's script to every page,
+   which is what AdSense checks during review, and turns on Auto ads if you enable them in AdSense.
+3. Optional, after approval: create ad units and put their slot IDs in `ads.slots` (`leaderboard`, `rectangle`,
+   `in_article`) for ads in those fixed places.
+4. In AdSense, turn on Google's consent message for the EEA, UK and Switzerland (Privacy & messaging). The privacy
    page already describes ad cookies.
-4. Save the `ads.txt` line AdSense gives you as `static/ads.txt`. The build puts it at the site root.
+5. Save the `ads.txt` line AdSense gives you as `static/ads.txt`. The build puts it at the site root.

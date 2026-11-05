@@ -1,22 +1,43 @@
 {
-  "name": "Matrix Mods",
-  "logo_text": "MATRIX//MODS",
-  "url": "https://matrixmods.dev",
+  "name": "Matrix Workshop",
+  "logo_text": "MATRIX//WORKSHOP",
+  "url": "https://matrixworkshop.dev",
   "author": "Rick",
-  "updated": "2026-11-03",
+  "updated": "2026-11-05",
   "minecraft": "1.21.1",
   "loader": "NeoForge",
   "description": "Four NeoForge 1.21.1 mods that bring the machine world into Minecraft: a scorched dimension, the Sentinels that hunt you there, and the tech to build machines that walk.",
-
   "links": {
     "modrinth": "",
-    "youtube": "",
-    "kofi": "",
+    "youtube": "https://www.youtube.com/@ricksongamesdevs",
+    "kofi": "https://ko-fi.com/s/a122f8f609",
     "github": ""
   },
-
+  "release": {
+    "date": "2026-11-25T17:00:00Z",
+    "label": "Public release on Modrinth",
+    "after": "Out now. Free on Modrinth."
+  },
+  "shop": [
+    {
+      "title": "Matrix Mod Collection (Early Access)",
+      "url": "https://ko-fi.com/s/a122f8f609",
+      "image": "https://storage.ko-fi.com/cdn/useruploads/post/53a6d638-b381-42bf-aa7c-32c7471cc0ae_thrunail_devlog2.png",
+      "summary": "Play Create: Legs & Coils and Matrix: Desert of the Real before the public release, with every future update included.",
+      "button": "Get Early Access",
+      "primary": true
+    },
+    {
+      "title": "SQUIDDY (X) Figura avatar",
+      "url": "https://ko-fi.com/s/f82da57ab0",
+      "image": "https://storage.ko-fi.com/cdn/useruploads/post/a1286b11-cd92-45bb-8a8a-90d1b9acf787_bf9fccf4-15c0-4821-8f82-144afe720131_squiddyixpng.png",
+      "summary": "Play as a Sentinel with procedural legs, using the Figura mod. Not needed for the mods; it's from the same machine world.",
+      "button": "See the avatar",
+      "primary": false
+    }
+  ],
   "ads": {
-    "mode": "placeholder",
+    "mode": "adsense",
     "adsense_client": "",
     "slots": {
       "leaderboard": "",
@@ -24,26 +45,39 @@
       "in_article": ""
     }
   },
-
   "nav": [
-    { "label": "Mods", "href": "mods/" },
-    { "label": "Wiki", "href": "wiki/" },
-    { "label": "Roadmap", "href": "roadmap/" },
-    { "label": "Devlogs", "href": "devlogs/" },
-    { "label": "Report a bug", "href": "support/" }
+    {
+      "label": "Mods",
+      "href": "mods/"
+    },
+    {
+      "label": "Wiki",
+      "href": "wiki/"
+    },
+    {
+      "label": "Roadmap",
+      "href": "roadmap/"
+    },
+    {
+      "label": "Devlogs",
+      "href": "devlogs/"
+    },
+    {
+      "label": "Report a bug",
+      "href": "support/"
+    }
   ],
-
   "devlogs": [
     {
-      "title": "Devlog #2",
+      "title": "Legs & Coils Dev Blog #02",
       "date": "",
-      "youtube_id": "",
+      "youtube_id": "exy8anJu2bY",
       "summary": ""
     },
     {
-      "title": "Devlog #1",
+      "title": "Legs & Coils Dev Blog #01",
       "date": "",
-      "youtube_id": "",
+      "youtube_id": "L8VB_2Lqqn4",
       "summary": ""
     }
   ]
