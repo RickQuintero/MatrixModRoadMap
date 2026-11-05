@@ -939,7 +939,7 @@
       "summary": "A hip for a two-legged robot. Its leg hangs straight down and bends forward at the knee.",
       "body": [
         "Place one Humanoid Brain Controller per leg where the hips should be, usually two side by side under the robot's body. Its glowing strip is the front: the robot faces that way and its knees bend that way. The leg hangs straight under the hip, stands tall with soft knees, and steps like a person's, on the same walking system as the insect Brain Controller (both can share a machine).",
-        "<b>Keep it upright with two Advanced Gyroscopes.</b> A robot on two legs is tall and narrow, and its legs alone can't hold its heading: without help it starts to spin and falls. Put two powered Advanced Gyroscopes on it: one in <b>Gyroscope</b> mode keeps it upright, one as an <b>Inertial Damper</b> keeps it facing where it walks. With them it walks straight and steady.",
+        "<b>Walking straight.</b> A robot on two legs walks upright on its own, but drifts slowly off its heading. For a perfectly straight walk, put two powered Advanced Gyroscopes on it: one in <b>Gyroscope</b> mode keeps it upright, one as an <b>Inertial Damper</b> keeps it facing where it walks.",
         "<b>Right-click</b> for its screen, with the same settings as the Brain Controller: leg length (Auto or 1 to 32 blocks), knees, width at the root and at the tip, and the foot (none, a forward-pointing sole, or a claw). The block <b>in front</b> of it dresses the leg and the block <b>behind</b> it the knee and foot, since below is where the leg goes.",
         "Drive it with a Locomotion Core like any walking machine."
       ],
@@ -961,7 +961,7 @@
           "Blocks in front and behind"
         ],
         [
-          "Needs",
+          "Walks straight with",
           "Two Advanced Gyroscopes (Gyroscope + Inertial Damper)"
         ]
       ],
@@ -985,13 +985,14 @@
       "summary": "Steers a walking machine with redstone.",
       "body": [
         "Place it on the machine looking the way it should walk: the glowing arrow on its base and the eye on its pyramid then point that way.",
-        "Redstone behind it, on top or below walks forward. In front of the arrow, it walks backward. On the left or right side, it turns that way, on the spot or while walking. Signal strength sets the speed. With no signal the machine stands still on its feet.",
+        "Redstone behind it or on top walks forward. In front of the arrow, it walks backward. On the left or right side, it turns that way, on the spot or while walking. Signal strength sets the speed. With no signal the machine stands still on its feet.",
+        "<b>Sitting:</b> redstone from <b>below</b> makes the machine sit. It lowers itself on its legs until its underside is just off the ground, so you can climb aboard, and doesn't walk while sitting. When the signal stops it stays down for 5 more seconds, then stands up again; the signal returning restarts the wait. Works with Brain Controllers and Humanoid Brain Controllers alike.",
         "A machine that's struggling to balance (too few legs for its weight, or its weight far outside its feet) slows down and stops walking until it's steady again."
       ],
       "facts": [
         [
           "Forward",
-          "Behind, top or bottom"
+          "Behind or top"
         ],
         [
           "Backward",
@@ -1000,6 +1001,10 @@
         [
           "Turn",
           "Left or right side"
+        ],
+        [
+          "Sit",
+          "Bottom (stays down 5 s after)"
         ],
         [
           "Speed",
@@ -1124,7 +1129,7 @@
         "Gyroscope mode keeps the machine's up pointing up while leaving it free to turn left and right.",
         "Inertial Damper mode takes a snapshot of the machine's angle when the redstone signal turns on and holds that exact angle on all three axes. Switch it on while a walker is level to keep the body steady over uneven steps.",
         "Redstone strength from 0 to 15 sets how hard it corrects. Several gyroscopes on one machine add together.",
-        "On walking machines, use two: one in Gyroscope mode keeps the machine upright and one as an Inertial Damper keeps it on course. Two-legged robots (Humanoid Brain Controller) need both."
+        "On walking machines, use two: one in Gyroscope mode keeps the machine upright and one as an Inertial Damper keeps it on course. Two-legged robots (Humanoid Brain Controller) walk perfectly straight with both."
       ],
       "facts": [
         [

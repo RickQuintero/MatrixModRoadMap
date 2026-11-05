@@ -381,7 +381,10 @@
         "version": "1.8.0",
         "notes": [
           "New: the Coil Weapon, a short-range electrical weapon built from Electro Lift Coil technology.",
-          "New: the Humanoid Brain Controller, for two-legged robots. Legs hang straight under the hips and bend forward at the knee like a person's, on the same walking system as the insect legs. Pair it with two Advanced Gyroscopes to keep the robot upright and on course.",
+          "Feet always land under their own hips: a ship just assembled no longer plants a foot in the wrong place, and a humanoid foot pushed out of place steps back.",
+          "Legs move smoothly between server updates, and legs on ships cast shadows with shader packs.",
+          "Locomotion Core sitting: redstone from below lowers the machine to the ground so players can climb on; it stands up 5 seconds after the signal stops.",
+          "New: the Humanoid Brain Controller, for two-legged robots. Legs hang straight under the hips and bend forward at the knee like a person's, on the same walking system as the insect legs. They walk upright on their own; two Advanced Gyroscopes make the walk perfectly straight.",
           "Brain Controller screen: leg length Auto or 1 to 32 blocks, 1 to 16 knees, width at the root and at the tip, and the foot: none, a cube, or a claw.",
           "Leg parts glow when the block they copy glows (Sea Lantern, Glowstone, Magma...).",
           "Superconductors are now a plain block that thousands of can share a machine: no more slowdown when stacking them. Their electromagnetic field is an animated glow, with arcs and one hum per machine.",
