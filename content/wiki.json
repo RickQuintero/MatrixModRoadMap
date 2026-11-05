@@ -890,7 +890,8 @@
       "body": [
         "Place a Brain Controller on a machine where a leg should attach, facing the way the leg should reach. The machine grows a leg there: it finds solid footing, steps when the foot falls behind, and pushes the machine up to standing height. Add more for more legs. Breaking one removes its leg.",
         "All the legs on a machine work together. They step in a balanced rhythm (diagonal pairs on four legs, tripods on six), share the weight, and keep the machine level on slopes and over steps. The block lights up while its leg is carrying weight.",
-        "<b>Right-click</b> to open its screen. <b>Leg length</b>: Auto measures it from the ground the first time the machine runs, so it stands at the height you built it; or pick 1 to 32 blocks. <b>Knees</b>: 1 to 16 joints along the leg; more knees curl it more smoothly. <b>Width at root</b> and <b>at tip</b> shape the leg, thick at the hip and thin at the foot or the other way round. <b>Foot</b>: none, a cube, or a claw of two crossed bars. Hold Shift to step length and widths by 4.",
+        "<b>Right-click</b> to open its screen; each setting is a slider (drag it, or use the arrow keys). <b>Leg length</b>: Auto measures it from the ground the first time the machine runs, so it stands at the height you built it; or pick 1 to 64 blocks. <b>Knees</b>: 1 to 16 joints along the leg; more knees curl it more smoothly. <b>Width at root</b> and <b>at tip</b> (Auto or 1 to 64 pixels) shape the leg, thick at the hip and thin at the foot or the other way round. Width only changes the look, not how much the leg can carry. <b>Foot</b>: none, a cube, or a claw of two crossed bars.",
+        "<b>Power</b> (0.25x to 10x, default 1x) sets how much of the machine this leg may carry. 1x suits most machines, so you only need it for very heavy or lopsided builds. The screen's <b>Load</b> panel shows the share of the machine's mass the leg carries, the power it needs, and its status: OK, near its limit, or <b>Overloaded</b> with the power to set. Raise power only on the legs that say Overloaded, usually the ones under the heaviest part; a machine whose legs are all too weak sinks onto its hull.",
         "The leg takes its look from the blocks around the controller: the block <b>below</b> dresses the segments, the block <b>above</b> the knees and foot. Any block works, glass and modded blocks included. With none, it's iron with polished blackstone joints."
       ],
       "facts": [
@@ -900,7 +901,7 @@
         ],
         [
           "Leg length",
-          "Auto, or 1 to 32 blocks"
+          "Auto, or 1 to 64 blocks"
         ],
         [
           "Knees",
@@ -908,7 +909,11 @@
         ],
         [
           "Width",
-          "Root and tip, 1 to 32 pixels"
+          "Root and tip, Auto or 1 to 64 pixels"
+        ],
+        [
+          "Power",
+          "0.25x to 10x per leg, 1x by default"
         ],
         [
           "Foot",
@@ -940,7 +945,7 @@
       "body": [
         "Place one Humanoid Brain Controller per leg where the hips should be, usually two side by side under the robot's body. Its glowing strip is the front: the robot faces that way and its knees bend that way. The leg hangs straight under the hip, stands tall with soft knees, and steps like a person's, on the same walking system as the insect Brain Controller (both can share a machine).",
         "<b>Walking straight.</b> A robot on two legs walks upright on its own, but drifts slowly off its heading. For a perfectly straight walk, put two powered Advanced Gyroscopes on it: one in <b>Gyroscope</b> mode keeps it upright, one as an <b>Inertial Damper</b> keeps it facing where it walks.",
-        "<b>Right-click</b> for its screen, with the same settings as the Brain Controller: leg length (Auto or 1 to 32 blocks), knees, width at the root and at the tip, and the foot (none, a forward-pointing sole, or a claw). The block <b>in front</b> of it dresses the leg and the block <b>behind</b> it the knee and foot, since below is where the leg goes.",
+        "<b>Right-click</b> for its screen, with the same sliders as the Brain Controller: leg length (Auto or 1 to 64 blocks), knees, width at the root and at the tip, power with its Load panel, and the foot (none, a forward-pointing sole, or a claw). The block <b>in front</b> of it dresses the leg and the block <b>behind</b> it the knee and foot, since below is where the leg goes.",
         "Drive it with a Locomotion Core like any walking machine."
       ],
       "facts": [
@@ -954,7 +959,11 @@
         ],
         [
           "Leg length",
-          "Auto, or 1 to 32 blocks"
+          "Auto, or 1 to 64 blocks"
+        ],
+        [
+          "Power",
+          "0.25x to 10x per leg, 1x by default"
         ],
         [
           "Look",
