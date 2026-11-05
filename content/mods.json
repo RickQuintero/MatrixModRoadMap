@@ -293,11 +293,11 @@
     "github": "",
     "logo": "lnc/legs-and-coils-logo.webp",
     "cover_texture": "lnc/superconductor.png",
-    "summary": "Electromagnetic levitation, gyroscopes and procedurally walking legs for Create Aeronautics machines.",
+    "summary": "Electromagnetic levitation, gyroscopes and machines that walk on procedural legs for Create Aeronautics.",
     "goal": "Give players technology capable of surviving in the Machine World.",
     "about": [
-      "Legs & Coils adds parts for the physics machines you build with Create Aeronautics. Superconductors float your machine, Electro Lift Coils push it in any direction, the Advanced Gyroscope keeps it level, and the Brain Controller turns swivel bearings into legs that step on their own.",
-      "Every leg solves its own inverse kinematics in the machine's frame, so it keeps walking when the body tilts. A Gait Controller times up to four legs so the machine always keeps feet on the ground."
+      "Legs & Coils adds parts for the physics machines you build with Create Aeronautics. Superconductors float your machine, Electro Lift Coils push it in any direction, the Advanced Gyroscope keeps it level, and Brain Controllers give it legs.",
+      "Put a Brain Controller wherever a leg should be and the machine grows one there. The legs find footing on their own, step in a balanced rhythm (diagonal pairs on four legs, tripods on six), carry the machine's weight and keep it level, on slopes and over steps. A Locomotion Core steers it with redstone."
     ],
     "requires": [
       {
@@ -314,7 +314,7 @@
       },
       {
         "name": "Create Aeronautics",
-        "version": "for swivel bearings (walking legs)"
+        "version": "to assemble machines"
       }
     ],
     "features": [
@@ -330,18 +330,18 @@
       },
       {
         "name": "Procedural Walking Machines",
-        "status": "done",
-        "note": "Brain Controllers step each leg; a Gait Controller times up to four."
+        "status": "partial",
+        "note": "Rebuilt in 1.8.0: each Brain Controller is a leg that finds its own footing and steps in a balanced gait. In testing in game."
       },
       {
         "name": "Inverse Kinematics",
-        "status": "done",
-        "note": "Two-bone IK solved in the machine's own frame, so legs work while it tilts."
+        "status": "partial",
+        "note": "Every leg bends at the knee to reach its foot, worked out in the machine's frame so it holds while the machine turns and tilts. In testing with the new walking."
       },
       {
         "name": "Coil Weapons",
-        "status": "planned",
-        "note": ""
+        "status": "partial",
+        "note": "The first one, the Coil Weapon, arcs electricity into up to four targets within 10 blocks. It's in testing for the next update."
       },
       {
         "name": "Machine Propulsion",
@@ -353,7 +353,7 @@
       {
         "kind": "crash",
         "title": "Crash when a Brain Controller moves a Swivel Bearing",
-        "detail": "Activating a linked swivel bearing crashed the game with ClassNotFoundException: RotaryConstraintHandle on Sable 2.x, which moved that class. Fixed in 1.7.6: legs work on Sable 1.2.2 and 2.x.",
+        "detail": "Activating a linked swivel bearing crashed the game with ClassNotFoundException: RotaryConstraintHandle on Sable 2.x, which moved that class. Fixed in 1.7.6, and gone for good in 1.8.0: legs no longer use bearings.",
         "status": "fix-ready"
       },
       {
@@ -361,6 +361,12 @@
         "title": "Crash on dedicated servers",
         "detail": "The server crashed while loading because network code touched client-only classes. Fixed in 1.7.6.",
         "status": "fix-ready"
+      },
+      {
+        "kind": "limitation",
+        "title": "Legs stand only on the world",
+        "detail": "Feet find footing on world blocks. They can't stand on other machines yet.",
+        "status": "planned"
       },
       {
         "kind": "limitation",
@@ -372,11 +378,26 @@
     "changelog": [
       {
         "date": "",
-        "version": "1.7.6",
+        "version": "1.8.0",
         "notes": [
-          "Fixed the crash when a Brain Controller drives a Swivel Bearing on Sable 2.x (Create Aeronautics 1.3+).",
+          "New: the Coil Weapon, a short-range electrical weapon built from Electro Lift Coil technology.",
+          "New: the Humanoid Brain Controller, for two-legged robots. Legs hang straight under the hips and bend forward at the knee like a person's, on the same walking system as the insect legs. Pair it with two Advanced Gyroscopes to keep the robot upright and on course.",
+          "Brain Controller screen: leg length Auto or 1 to 32 blocks, 1 to 16 knees, width at the root and at the tip, and the foot: none, a cube, or a claw.",
+          "Leg parts glow when the block they copy glows (Sea Lantern, Glowstone, Magma...).",
+          "Superconductors are now a plain block that thousands of can share a machine: no more slowdown when stacking them. Their electromagnetic field is an animated glow, with arcs and one hum per machine.",
+          "Walking machines stay safe under any build: two legs under a long netherite beam no longer spin up or launch it. Balancing uses each axis's real weight, settles smoothly, and has firm limits; a machine its legs can't hold tips gently onto its hull, and stops walking while it struggles.",
+          "Legs take their look from the blocks around the controller: the block below for the segments, the block above for the knees and foot. Iron and polished blackstone without them.",
+          "Leg surfaces no longer render inside out, and textures tile at block scale instead of stretching.",
+          "New models for the Locomotion Core (a pyramid artifact with an arrow showing the way it walks), the Brain Controller (a robotic joint) and the Advanced Gyroscope (nested gimbal rings around a spinning core).",
+          "Fixed broken Advanced Gyroscopes and leg controllers still showing on ships.",
+          "Fixed the Heavy Electro Lift's icon covering its neighbours in inventories.",
+          "The Link Controller is gone: legs don't need linking.",
+          "Walking rebuilt from scratch: a Brain Controller is now one leg. Place it where a leg should be, and the machine grows a leg there that finds footing, steps and carries its weight. No bearings or linking.",
+          "Legs step in a balanced rhythm: diagonal pairs on four legs, tripods on six, one at a time on three. The body sways over the planted feet when a step needs it, and stays level on slopes and steps.",
+          "The Gait Controller is now the Locomotion Core: redstone on its sides walks the machine forward, back and turns it.",
+          "The Probe Mover now shows how a walking machine plans its steps, while you hold it.",
           "Fixed the crash on dedicated servers.",
-          "Requires Sable 1.2.2 up to (not including) 3.0."
+          "The mod list now shows the real version number."
         ]
       },
       {
