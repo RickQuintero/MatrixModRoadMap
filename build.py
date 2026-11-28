@@ -631,7 +631,11 @@ def build_support():
         for m in sorted(MODS, key=lambda m: m["phase"]) if m["issues"])
     gh = SITE["links"].get("github")
     kofi = SITE["links"].get("kofi")
-    where = (f'Open an issue on <a href="{e(gh)}" rel="noopener">GitHub</a>.' if gh else
+    repos = [m for m in sorted(MODS, key=lambda m: m["phase"]) if m["github"]]
+    where = ("Open an issue on the mod's GitHub page: " + ", ".join(
+                 f'<a href="{e(m["github"].rstrip("/"))}/issues" rel="noopener">{e(m["name"])}</a>' for m in repos) + "."
+             if repos else
+             f'Open an issue on <a href="{e(gh)}" rel="noopener">GitHub</a>.' if gh else
              f'Leave a message on <a href="{e(kofi)}" rel="noopener">Ko-fi</a>.' if kofi else
              "Bug reports will open on GitHub when the source goes public.")
     kofi_block = (f'<section class="section panel"><h2>Support the project</h2><p>The mods are free and open source. '
