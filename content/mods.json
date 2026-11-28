@@ -287,7 +287,7 @@
     "phase": 4,
     "phase_name": "The Resistance",
     "mod_id": "aeronautics_ik",
-    "version": "1.7.5",
+    "version": "1.9.0",
     "status": "released",
     "modrinth": "",
     "github": "https://github.com/RickQuintero/CreateLegs-Coils",
@@ -376,6 +376,19 @@
       }
     ],
     "changelog": [
+      {
+        "date": "",
+        "version": "1.9.0",
+        "notes": [
+          "New: Plasma, Laser and Coil Turrets. Automated turrets that track players, hostile mobs or animals and fire while powered by redstone from below.",
+          "New: the Grip foot. A machine whose legs all have Grip feet (four or more) climbs walls, crosses ledges and walks on ceilings.",
+          "New: Apply to all legs on this ship, in the Brain Controller screen, copies one leg's settings to the others on the same machine.",
+          "Feet only stand where the ground is flat around them, so legs stop balancing on lips and broken ground.",
+          "Long-legged Grip machines walk no faster than 8-block legs and brake at ledges, so they no longer run off edges.",
+          "A Grip machine that ends up upside down lets go and lands back on its feet instead of hanging in place.",
+          "The Locomotion Core keeps braking when it isn't walking: a machine stops in about half the distance, and walkers without Grip feet stay more level on rough ground."
+        ]
+      },
       {
         "date": "",
         "version": "1.8.0",
